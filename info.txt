@@ -1,0 +1,14 @@
+{
+    'PCM_16': 'Signed 16 bit PCM', 
+    'PCM_24': 'Signed 24 bit PCM', 
+    'PCM_32': 'Signed 32 bit PCM', 
+    'PCM_U8': 'Unsigned 8 bit PCM', 
+    'FLOAT': '32 bit float', 
+    'DOUBLE': '64 bit float', 
+    'ULAW': 'U-Law', 
+    'ALAW': 'A-Law', 
+    'IMA_ADPCM': 'IMA ADPCM', 
+    'MS_ADPCM': 'Microsoft ADPCM', 
+    'GSM610': 'GSM 6.10', 
+    'G721_32': '32kbs G721 ADPCM'
+}
